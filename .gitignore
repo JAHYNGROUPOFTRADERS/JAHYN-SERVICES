@@ -162,3 +162,8 @@ htmlcov/
 instance/
 config.py
 settings.py
+
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
